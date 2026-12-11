@@ -39,6 +39,11 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
 
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
+    // glow has no home page: the bare domain goes to the main site (Lovable did this as a
+    // domain setting; on Cloudflare it lives here).
+    if (new URL(request.url).pathname === "/") {
+      return Response.redirect("https://hairqare.co/", 301);
+    }
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
