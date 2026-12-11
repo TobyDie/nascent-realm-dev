@@ -19,6 +19,10 @@ config.name = WORKER_NAME;
 config.workers_dev = false;
 config.preview_urls = false;
 delete config.routes;
+// Serve a static file only on its exact path, like Lovable did. Without this, Cloudflare maps
+// /14-the-haircare-challenge to public/14-the-haircare-challenge/index.html (the old static page)
+// via a trailing-slash redirect, instead of letting the app's /14 route render.
+config.assets = { ...config.assets, html_handling: "none" };
 writeFileSync(configPath, JSON.stringify(config, null, 2));
 
 // One rule per top-level folder of public/ (e.g. /34-the-haircare-challenge-assets/*):
