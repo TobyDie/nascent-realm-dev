@@ -1,0 +1,42 @@
+name: Deploy to Cloudflare
+
+# Builds the site and deploys it as the Cloudflare Worker "glow-hairqare" in Holinic's account.
+# Which hostname serves that Worker is set once in Cloudflare (custom domain), not here:
+# today it is glow-next.hairqare.co (test); glow.hairqare.co still points at Lovable.
+on:
+  push:
+    branches: [main, cloudflare-deploy]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-cloudflare
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.3.5
+
+      - name: Install
+        run: bun install --frozen-lockfile
+
+      - name: Build
+        run: bun run build
+
+      - name: Prepare Worker config
+        run: node scripts/cf-prepare-deploy.mjs
+
+      - name: Deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4.101.0 deploy --config .output/server/wrangler.json
