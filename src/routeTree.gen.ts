@@ -10,6 +10,15 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as R1ChangestartdateRouteImport } from './routes/1-changestartdate'
+import { Route as R1ContactUsRouteImport } from './routes/1-contact-us'
+import { Route as R1DisclaimersRouteImport } from './routes/1-disclaimers'
+import { Route as R1HaircareCollectiveRouteImport } from './routes/1-haircare-collective'
+import { Route as R1HomeRouteImport } from './routes/1-home'
+import { Route as R1OurStoryRouteImport } from './routes/1-our-story'
+import { Route as R1PrivacyPolicyRouteImport } from './routes/1-privacy-policy'
+import { Route as R1TermsOfServiceSuccessRouteImport } from './routes/1-terms-of-service-success'
+import { Route as R1TheHaircareCollectiveRouteImport } from './routes/1-the-haircare-collective'
 import { Route as R14NativeRouteImport } from './routes/14-native'
 import { Route as R14TheHaircareChallengeRouteImport } from './routes/14-the-haircare-challenge'
 import { Route as R17TheHaircareChallengeRouteImport } from './routes/17-the-haircare-challenge'
@@ -29,6 +38,11 @@ import { Route as R30TheHaircareChallengeRouteImport } from './routes/30-the-hai
 import { Route as R31TheHaircareChallengeRouteImport } from './routes/31-the-haircare-challenge'
 import { Route as R34TheHaircareChallengeRouteImport } from './routes/34-the-haircare-challenge'
 import { Route as R37TheHaircareChallengeRouteImport } from './routes/37-the-haircare-challenge'
+import { Route as R4MeWaitlistThankYouRouteImport } from './routes/4-me-waitlist-thank-you'
+import { Route as R5MeWaitlistThankYouRouteImport } from './routes/5-me-waitlist-thank-you'
+import { Route as R6HaircareChallengerRouteImport } from './routes/6-haircare-challenger'
+import { Route as R6MeWaitlistThankYouRouteImport } from './routes/6-me-waitlist-thank-you'
+import { Route as R7ChallengeRouteImport } from './routes/7-challenge'
 import { Route as Backup14TheHaircareChallengeRouteImport } from './routes/backup-14-the-haircare-challenge'
 import { Route as CreatorsRouteImport } from './routes/creators'
 import { Route as TheHaircareChallengeRouteImport } from './routes/the-haircare-challenge'
@@ -45,6 +59,51 @@ import { Route as CreatorsHubTipsRouteImport } from './routes/creators.hub.tips'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R1ChangestartdateRoute = R1ChangestartdateRouteImport.update({
+  id: '/1-changestartdate',
+  path: '/1-changestartdate',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R1ContactUsRoute = R1ContactUsRouteImport.update({
+  id: '/1-contact-us',
+  path: '/1-contact-us',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R1DisclaimersRoute = R1DisclaimersRouteImport.update({
+  id: '/1-disclaimers',
+  path: '/1-disclaimers',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R1HaircareCollectiveRoute = R1HaircareCollectiveRouteImport.update({
+  id: '/1-haircare-collective',
+  path: '/1-haircare-collective',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R1HomeRoute = R1HomeRouteImport.update({
+  id: '/1-home',
+  path: '/1-home',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R1OurStoryRoute = R1OurStoryRouteImport.update({
+  id: '/1-our-story',
+  path: '/1-our-story',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R1PrivacyPolicyRoute = R1PrivacyPolicyRouteImport.update({
+  id: '/1-privacy-policy',
+  path: '/1-privacy-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R1TermsOfServiceSuccessRoute = R1TermsOfServiceSuccessRouteImport.update({
+  id: '/1-terms-of-service-success',
+  path: '/1-terms-of-service-success',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R1TheHaircareCollectiveRoute = R1TheHaircareCollectiveRouteImport.update({
+  id: '/1-the-haircare-collective',
+  path: '/1-the-haircare-collective',
   getParentRoute: () => rootRouteImport,
 } as any)
 const R14NativeRoute = R14NativeRouteImport.update({
@@ -142,6 +201,31 @@ const R37TheHaircareChallengeRoute = R37TheHaircareChallengeRouteImport.update({
   path: '/37-the-haircare-challenge',
   getParentRoute: () => rootRouteImport,
 } as any)
+const R4MeWaitlistThankYouRoute = R4MeWaitlistThankYouRouteImport.update({
+  id: '/4-me-waitlist-thank-you',
+  path: '/4-me-waitlist-thank-you',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R5MeWaitlistThankYouRoute = R5MeWaitlistThankYouRouteImport.update({
+  id: '/5-me-waitlist-thank-you',
+  path: '/5-me-waitlist-thank-you',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R6HaircareChallengerRoute = R6HaircareChallengerRouteImport.update({
+  id: '/6-haircare-challenger',
+  path: '/6-haircare-challenger',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R6MeWaitlistThankYouRoute = R6MeWaitlistThankYouRouteImport.update({
+  id: '/6-me-waitlist-thank-you',
+  path: '/6-me-waitlist-thank-you',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R7ChallengeRoute = R7ChallengeRouteImport.update({
+  id: '/7-challenge',
+  path: '/7-challenge',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const Backup14TheHaircareChallengeRoute =
   Backup14TheHaircareChallengeRouteImport.update({
     id: '/backup-14-the-haircare-challenge',
@@ -206,6 +290,15 @@ const CreatorsHubTipsRoute = CreatorsHubTipsRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/1-changestartdate': typeof R1ChangestartdateRoute
+  '/1-contact-us': typeof R1ContactUsRoute
+  '/1-disclaimers': typeof R1DisclaimersRoute
+  '/1-haircare-collective': typeof R1HaircareCollectiveRoute
+  '/1-home': typeof R1HomeRoute
+  '/1-our-story': typeof R1OurStoryRoute
+  '/1-privacy-policy': typeof R1PrivacyPolicyRoute
+  '/1-terms-of-service-success': typeof R1TermsOfServiceSuccessRoute
+  '/1-the-haircare-collective': typeof R1TheHaircareCollectiveRoute
   '/14-native': typeof R14NativeRoute
   '/14-the-haircare-challenge': typeof R14TheHaircareChallengeRoute
   '/17-the-haircare-challenge': typeof R17TheHaircareChallengeRoute
@@ -225,6 +318,11 @@ export interface FileRoutesByFullPath {
   '/31-the-haircare-challenge': typeof R31TheHaircareChallengeRoute
   '/34-the-haircare-challenge': typeof R34TheHaircareChallengeRoute
   '/37-the-haircare-challenge': typeof R37TheHaircareChallengeRoute
+  '/4-me-waitlist-thank-you': typeof R4MeWaitlistThankYouRoute
+  '/5-me-waitlist-thank-you': typeof R5MeWaitlistThankYouRoute
+  '/6-haircare-challenger': typeof R6HaircareChallengerRoute
+  '/6-me-waitlist-thank-you': typeof R6MeWaitlistThankYouRoute
+  '/7-challenge': typeof R7ChallengeRoute
   '/backup-14-the-haircare-challenge': typeof Backup14TheHaircareChallengeRoute
   '/creators': typeof CreatorsRouteWithChildren
   '/the-haircare-challenge': typeof TheHaircareChallengeRoute
@@ -240,6 +338,15 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/1-changestartdate': typeof R1ChangestartdateRoute
+  '/1-contact-us': typeof R1ContactUsRoute
+  '/1-disclaimers': typeof R1DisclaimersRoute
+  '/1-haircare-collective': typeof R1HaircareCollectiveRoute
+  '/1-home': typeof R1HomeRoute
+  '/1-our-story': typeof R1OurStoryRoute
+  '/1-privacy-policy': typeof R1PrivacyPolicyRoute
+  '/1-terms-of-service-success': typeof R1TermsOfServiceSuccessRoute
+  '/1-the-haircare-collective': typeof R1TheHaircareCollectiveRoute
   '/14-native': typeof R14NativeRoute
   '/14-the-haircare-challenge': typeof R14TheHaircareChallengeRoute
   '/17-the-haircare-challenge': typeof R17TheHaircareChallengeRoute
@@ -259,6 +366,11 @@ export interface FileRoutesByTo {
   '/31-the-haircare-challenge': typeof R31TheHaircareChallengeRoute
   '/34-the-haircare-challenge': typeof R34TheHaircareChallengeRoute
   '/37-the-haircare-challenge': typeof R37TheHaircareChallengeRoute
+  '/4-me-waitlist-thank-you': typeof R4MeWaitlistThankYouRoute
+  '/5-me-waitlist-thank-you': typeof R5MeWaitlistThankYouRoute
+  '/6-haircare-challenger': typeof R6HaircareChallengerRoute
+  '/6-me-waitlist-thank-you': typeof R6MeWaitlistThankYouRoute
+  '/7-challenge': typeof R7ChallengeRoute
   '/backup-14-the-haircare-challenge': typeof Backup14TheHaircareChallengeRoute
   '/the-haircare-challenge': typeof TheHaircareChallengeRoute
   '/creators/terms': typeof CreatorsTermsRoute
@@ -273,6 +385,15 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/1-changestartdate': typeof R1ChangestartdateRoute
+  '/1-contact-us': typeof R1ContactUsRoute
+  '/1-disclaimers': typeof R1DisclaimersRoute
+  '/1-haircare-collective': typeof R1HaircareCollectiveRoute
+  '/1-home': typeof R1HomeRoute
+  '/1-our-story': typeof R1OurStoryRoute
+  '/1-privacy-policy': typeof R1PrivacyPolicyRoute
+  '/1-terms-of-service-success': typeof R1TermsOfServiceSuccessRoute
+  '/1-the-haircare-collective': typeof R1TheHaircareCollectiveRoute
   '/14-native': typeof R14NativeRoute
   '/14-the-haircare-challenge': typeof R14TheHaircareChallengeRoute
   '/17-the-haircare-challenge': typeof R17TheHaircareChallengeRoute
@@ -292,6 +413,11 @@ export interface FileRoutesById {
   '/31-the-haircare-challenge': typeof R31TheHaircareChallengeRoute
   '/34-the-haircare-challenge': typeof R34TheHaircareChallengeRoute
   '/37-the-haircare-challenge': typeof R37TheHaircareChallengeRoute
+  '/4-me-waitlist-thank-you': typeof R4MeWaitlistThankYouRoute
+  '/5-me-waitlist-thank-you': typeof R5MeWaitlistThankYouRoute
+  '/6-haircare-challenger': typeof R6HaircareChallengerRoute
+  '/6-me-waitlist-thank-you': typeof R6MeWaitlistThankYouRoute
+  '/7-challenge': typeof R7ChallengeRoute
   '/backup-14-the-haircare-challenge': typeof Backup14TheHaircareChallengeRoute
   '/creators': typeof CreatorsRouteWithChildren
   '/the-haircare-challenge': typeof TheHaircareChallengeRoute
@@ -309,6 +435,15 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/1-changestartdate'
+    | '/1-contact-us'
+    | '/1-disclaimers'
+    | '/1-haircare-collective'
+    | '/1-home'
+    | '/1-our-story'
+    | '/1-privacy-policy'
+    | '/1-terms-of-service-success'
+    | '/1-the-haircare-collective'
     | '/14-native'
     | '/14-the-haircare-challenge'
     | '/17-the-haircare-challenge'
@@ -328,6 +463,11 @@ export interface FileRouteTypes {
     | '/31-the-haircare-challenge'
     | '/34-the-haircare-challenge'
     | '/37-the-haircare-challenge'
+    | '/4-me-waitlist-thank-you'
+    | '/5-me-waitlist-thank-you'
+    | '/6-haircare-challenger'
+    | '/6-me-waitlist-thank-you'
+    | '/7-challenge'
     | '/backup-14-the-haircare-challenge'
     | '/creators'
     | '/the-haircare-challenge'
@@ -343,6 +483,15 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/1-changestartdate'
+    | '/1-contact-us'
+    | '/1-disclaimers'
+    | '/1-haircare-collective'
+    | '/1-home'
+    | '/1-our-story'
+    | '/1-privacy-policy'
+    | '/1-terms-of-service-success'
+    | '/1-the-haircare-collective'
     | '/14-native'
     | '/14-the-haircare-challenge'
     | '/17-the-haircare-challenge'
@@ -362,6 +511,11 @@ export interface FileRouteTypes {
     | '/31-the-haircare-challenge'
     | '/34-the-haircare-challenge'
     | '/37-the-haircare-challenge'
+    | '/4-me-waitlist-thank-you'
+    | '/5-me-waitlist-thank-you'
+    | '/6-haircare-challenger'
+    | '/6-me-waitlist-thank-you'
+    | '/7-challenge'
     | '/backup-14-the-haircare-challenge'
     | '/the-haircare-challenge'
     | '/creators/terms'
@@ -375,6 +529,15 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/1-changestartdate'
+    | '/1-contact-us'
+    | '/1-disclaimers'
+    | '/1-haircare-collective'
+    | '/1-home'
+    | '/1-our-story'
+    | '/1-privacy-policy'
+    | '/1-terms-of-service-success'
+    | '/1-the-haircare-collective'
     | '/14-native'
     | '/14-the-haircare-challenge'
     | '/17-the-haircare-challenge'
@@ -394,6 +557,11 @@ export interface FileRouteTypes {
     | '/31-the-haircare-challenge'
     | '/34-the-haircare-challenge'
     | '/37-the-haircare-challenge'
+    | '/4-me-waitlist-thank-you'
+    | '/5-me-waitlist-thank-you'
+    | '/6-haircare-challenger'
+    | '/6-me-waitlist-thank-you'
+    | '/7-challenge'
     | '/backup-14-the-haircare-challenge'
     | '/creators'
     | '/the-haircare-challenge'
@@ -410,6 +578,15 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  R1ChangestartdateRoute: typeof R1ChangestartdateRoute
+  R1ContactUsRoute: typeof R1ContactUsRoute
+  R1DisclaimersRoute: typeof R1DisclaimersRoute
+  R1HaircareCollectiveRoute: typeof R1HaircareCollectiveRoute
+  R1HomeRoute: typeof R1HomeRoute
+  R1OurStoryRoute: typeof R1OurStoryRoute
+  R1PrivacyPolicyRoute: typeof R1PrivacyPolicyRoute
+  R1TermsOfServiceSuccessRoute: typeof R1TermsOfServiceSuccessRoute
+  R1TheHaircareCollectiveRoute: typeof R1TheHaircareCollectiveRoute
   R14NativeRoute: typeof R14NativeRoute
   R14TheHaircareChallengeRoute: typeof R14TheHaircareChallengeRoute
   R17TheHaircareChallengeRoute: typeof R17TheHaircareChallengeRoute
@@ -429,6 +606,11 @@ export interface RootRouteChildren {
   R31TheHaircareChallengeRoute: typeof R31TheHaircareChallengeRoute
   R34TheHaircareChallengeRoute: typeof R34TheHaircareChallengeRoute
   R37TheHaircareChallengeRoute: typeof R37TheHaircareChallengeRoute
+  R4MeWaitlistThankYouRoute: typeof R4MeWaitlistThankYouRoute
+  R5MeWaitlistThankYouRoute: typeof R5MeWaitlistThankYouRoute
+  R6HaircareChallengerRoute: typeof R6HaircareChallengerRoute
+  R6MeWaitlistThankYouRoute: typeof R6MeWaitlistThankYouRoute
+  R7ChallengeRoute: typeof R7ChallengeRoute
   Backup14TheHaircareChallengeRoute: typeof Backup14TheHaircareChallengeRoute
   CreatorsRoute: typeof CreatorsRouteWithChildren
   TheHaircareChallengeRoute: typeof TheHaircareChallengeRoute
@@ -441,6 +623,69 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/1-changestartdate': {
+      id: '/1-changestartdate'
+      path: '/1-changestartdate'
+      fullPath: '/1-changestartdate'
+      preLoaderRoute: typeof R1ChangestartdateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/1-contact-us': {
+      id: '/1-contact-us'
+      path: '/1-contact-us'
+      fullPath: '/1-contact-us'
+      preLoaderRoute: typeof R1ContactUsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/1-disclaimers': {
+      id: '/1-disclaimers'
+      path: '/1-disclaimers'
+      fullPath: '/1-disclaimers'
+      preLoaderRoute: typeof R1DisclaimersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/1-haircare-collective': {
+      id: '/1-haircare-collective'
+      path: '/1-haircare-collective'
+      fullPath: '/1-haircare-collective'
+      preLoaderRoute: typeof R1HaircareCollectiveRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/1-home': {
+      id: '/1-home'
+      path: '/1-home'
+      fullPath: '/1-home'
+      preLoaderRoute: typeof R1HomeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/1-our-story': {
+      id: '/1-our-story'
+      path: '/1-our-story'
+      fullPath: '/1-our-story'
+      preLoaderRoute: typeof R1OurStoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/1-privacy-policy': {
+      id: '/1-privacy-policy'
+      path: '/1-privacy-policy'
+      fullPath: '/1-privacy-policy'
+      preLoaderRoute: typeof R1PrivacyPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/1-terms-of-service-success': {
+      id: '/1-terms-of-service-success'
+      path: '/1-terms-of-service-success'
+      fullPath: '/1-terms-of-service-success'
+      preLoaderRoute: typeof R1TermsOfServiceSuccessRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/1-the-haircare-collective': {
+      id: '/1-the-haircare-collective'
+      path: '/1-the-haircare-collective'
+      fullPath: '/1-the-haircare-collective'
+      preLoaderRoute: typeof R1TheHaircareCollectiveRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/14-native': {
@@ -576,6 +821,41 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof R37TheHaircareChallengeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/4-me-waitlist-thank-you': {
+      id: '/4-me-waitlist-thank-you'
+      path: '/4-me-waitlist-thank-you'
+      fullPath: '/4-me-waitlist-thank-you'
+      preLoaderRoute: typeof R4MeWaitlistThankYouRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/5-me-waitlist-thank-you': {
+      id: '/5-me-waitlist-thank-you'
+      path: '/5-me-waitlist-thank-you'
+      fullPath: '/5-me-waitlist-thank-you'
+      preLoaderRoute: typeof R5MeWaitlistThankYouRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/6-haircare-challenger': {
+      id: '/6-haircare-challenger'
+      path: '/6-haircare-challenger'
+      fullPath: '/6-haircare-challenger'
+      preLoaderRoute: typeof R6HaircareChallengerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/6-me-waitlist-thank-you': {
+      id: '/6-me-waitlist-thank-you'
+      path: '/6-me-waitlist-thank-you'
+      fullPath: '/6-me-waitlist-thank-you'
+      preLoaderRoute: typeof R6MeWaitlistThankYouRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/7-challenge': {
+      id: '/7-challenge'
+      path: '/7-challenge'
+      fullPath: '/7-challenge'
+      preLoaderRoute: typeof R7ChallengeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/backup-14-the-haircare-challenge': {
       id: '/backup-14-the-haircare-challenge'
       path: '/backup-14-the-haircare-challenge'
@@ -703,6 +983,15 @@ const CreatorsRouteWithChildren = CreatorsRoute._addFileChildren(
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  R1ChangestartdateRoute: R1ChangestartdateRoute,
+  R1ContactUsRoute: R1ContactUsRoute,
+  R1DisclaimersRoute: R1DisclaimersRoute,
+  R1HaircareCollectiveRoute: R1HaircareCollectiveRoute,
+  R1HomeRoute: R1HomeRoute,
+  R1OurStoryRoute: R1OurStoryRoute,
+  R1PrivacyPolicyRoute: R1PrivacyPolicyRoute,
+  R1TermsOfServiceSuccessRoute: R1TermsOfServiceSuccessRoute,
+  R1TheHaircareCollectiveRoute: R1TheHaircareCollectiveRoute,
   R14NativeRoute: R14NativeRoute,
   R14TheHaircareChallengeRoute: R14TheHaircareChallengeRoute,
   R17TheHaircareChallengeRoute: R17TheHaircareChallengeRoute,
@@ -722,6 +1011,11 @@ const rootRouteChildren: RootRouteChildren = {
   R31TheHaircareChallengeRoute: R31TheHaircareChallengeRoute,
   R34TheHaircareChallengeRoute: R34TheHaircareChallengeRoute,
   R37TheHaircareChallengeRoute: R37TheHaircareChallengeRoute,
+  R4MeWaitlistThankYouRoute: R4MeWaitlistThankYouRoute,
+  R5MeWaitlistThankYouRoute: R5MeWaitlistThankYouRoute,
+  R6HaircareChallengerRoute: R6HaircareChallengerRoute,
+  R6MeWaitlistThankYouRoute: R6MeWaitlistThankYouRoute,
+  R7ChallengeRoute: R7ChallengeRoute,
   Backup14TheHaircareChallengeRoute: Backup14TheHaircareChallengeRoute,
   CreatorsRoute: CreatorsRouteWithChildren,
   TheHaircareChallengeRoute: TheHaircareChallengeRoute,
